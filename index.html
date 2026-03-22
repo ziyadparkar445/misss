@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Ridhi ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        height: 100vh;
+        overflow: hidden;
+        text-align: center;
+        color: white;
+    }
+
+    .start-screen, .letter {
+        position: absolute;
+        width: 100%;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .letter {
+        display: none;
+        padding: 20px;
+        animation: fadeIn 2s forwards;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 30px;
+        background: white;
+        color: #ff4d6d;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: scale(1.1);
+    }
+
+    p {
+        max-width: 700px;
+        margin: 20px auto;
+        font-size: 20px;
+        line-height: 1.7;
+        opacity: 0;
+        animation: fadeIn 2s forwards;
+    }
+
+    p:nth-child(2) { animation-delay: 1s; }
+    p:nth-child(3) { animation-delay: 3s; }
+    p:nth-child(4) { animation-delay: 5s; }
+    p:nth-child(5) { animation-delay: 7s; }
+
+    @keyframes fadeIn {
+        to { opacity: 1; }
+    }
+
+    .heart {
+        position: absolute;
+        font-size: 20px;
+        animation: float 5s linear infinite;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(100vh); opacity: 1; }
+        100% { transform: translateY(-10vh); opacity: 0; }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="start-screen">
+    <h1>Hey Ridhi 💌</h1>
+    <p>I got something to say to you... ❤️</p>
+    <button onclick="openLetter()">Click Here 💖</button>
+</div>
+
+<div class="letter">
+    <h1>My Dearest Love ❤️</h1>
+
+    <p>
+        From the moment you came into my life, everything just felt… better 🌸❤️  
+        You are honestly one of the most beautiful souls I have ever met 💕✨  
+    </p>
+
+    <p>
+        I still remember those days we spent together 😌💭  
+        The late-night talks 🌙, the endless laughter 😂,  
+        and the way you made even the simplest moments feel so special 💖  
+    </p>
+
+    <p>
+        You are not just my girlfriend… you are my happiness 🥺❤️  
+        the reason behind my smiles 😊, and the peace in my chaos 💫  
+    </p>
+
+    <p>
+        I miss you more than words can explain 💔  
+        but no matter what… my heart will always choose you ❤️♾️  
+    </p>
+
+    <p>
+        I just want you to know…  
+        I love you so much Ridhi 😘💋❤️💖  
+    </p>
+</div>
+
+<script>
+function openLetter() {
+    document.querySelector(".start-screen").style.display = "none";
+    document.querySelector(".letter").style.display = "block";
+}
+
+// floating hearts
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = ["❤️","💖","💕","💗","💋","😘"][Math.floor(Math.random()*6)];
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 5000);
+}
+
+setInterval(createHeart, 250);
+</script>
+
+</body>
+</html>D
